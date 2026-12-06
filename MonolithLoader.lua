@@ -1,1 +1,657 @@
-local _da=(function(v0,v1,v2,v3)local v4={}return function(v5)local v6=v4[v5]if v6==nil then local v7=v3[v5]local v8={}for v9=1,#v7[1] do v8[v9]=v1((v0(v7[1],v9)-v7[2]-v9*v7[3])%256)end v6=v2(v8)v4[v5]=v6 end return v6 end end)(string.byte,string.char,table.concat,{{"\220\204\176\144\119\034\251\223\001\231\202\175\144\113\096\056\225\003\225\217\183\086\120\085\053\038\000\242\211\190\149\117\102\017\234\023\243\218\183\149\134\107\010\036\009\254",144,228},{"\198\027\077\129\177\225\031\070\064\175\220\035\011\132\187\234",70,51},{"\099\236\078\211\044\166\020",166,109},{"\108\042\179\078\242\114\031\199\102\244\137\038",125,155},{"\018\249\180\138\042\024\227\177\121\033\252\210\159\091\030\233",244,201},{"\126\185\202\199\241\022\050\061\079\105",20,24},{"\038\187\036\137\213\080\198\051\143\242\093",117,105},{"\053\010\182\082\221\180\081",73,169},{"\076\213\229\094\030\230\167\101\035\051\172\104",44,194},{"\154\018",9,108},{"\197\231\243\251\031\039\064\082",76,19},{"\225\097\222\084\216\080",239,127},{"\077\099\138",238,24},{"\027\132\001\135\252",43,124},{"\210\206\167\130\089\048\021\227",171,218},{"\240\198\153\110\024\244\192\230\104\142\016\054\184\222\096\134\008\228\176\214\088\126\000\038\168\206\080\118\248\212\160\198\072\110\240\022\152\190\064\102\232\196\144\182\056\094\224\006\136\174\048\086",207,212},{"\148\236\074\091\208\011\094\179\246\051\117\205\245\079\164\240\043\109\183",250,72},{"\124\169\221\223",206,57},{"\142\023\100\060\112\254\210\090\157\014\157\113\218\094",173,134},{"\041\150\192\214\016\059\047\129\185\212\248\250",209,41},{"\013\244\183\254\161\203\047\088\053\166\196\234\029",200,37},{"\184\183\146\241\172\238\106\176\160\041\095\157\232",91,61},{"\223\077\160\013\019\184\012\122\123\025\126\206\054\139\158\069\075\234\087\162\006\097\117\193\075\199\020\124\214\221\094\214\063\069\202\062\172\187",49,90},{"\105\081\051\168\187\156\098\041\000\193\142\038\230\228\212\149\113\063\186\175\155\120\242\235\211\181\042\062\021\230\098\113\254\026\223\191\054\083\032\229\124",80,206},{"\100\044\217\160\000\255\173\117\208\219\121\063\160\161\073\000\181\036\039\218\064\053\168\160\089\010\190\113\050\217\150\080\176\168\093\034\201\119\045\170",92,180},{"\150\162\139\095\079\224\004\166\212\177\168\050\091\065\045\017\245\146",110,227},{"\163\085\213\111\185",222,134},{"\022\071\069\038\016\216",1,239},{"\252\211\135\037\144\124\016\194\094\000\184",40,165},{"\053\082\073\049\026\021\191\253\154\221\193\174\161\151\064\133\106\088\004\064\043\048\200\012\239\237\226\194\192\109\080\117\132\124\020\070\061\040\033\023\200",1,241},{"\104\059\236\185\107\026\210\157\072\001\119\131\048\245\171\114\211\211\153\080\008\117\131\049\232\093\098\022\228\069\082\254\197\131\044\243\105\021\003\219\156\253\248\184\108\046\237\103",89,186},{"\176\207\199\226\209\225\185\234\225",93,3},{"\220\083\167\253\079\161\001\074\130\241\090\139\212",58,85},{"\112\206\050\200\053\155\252\115",177,106},{"\100\063\048\056\029\001\228\197",40,231},{"\034\071\107\115\136\166\148\215\224",186,21},{"\135\152\108\093\058",92,229},{"\141\142\165\194\205\229\235",43,13},{"\102\030\236\197\130\073\024\228",77,196},{"\241\094\213\121\225\093\219\080\210\081",35,121},{"\167\001\093\162\195\033\107\183\007",10,73},{"\189\128\159\096\126\064\095\032\060\000\025\224\004\192\216",128,240},{"\216\140\090\219\200\136\060\247\162\100",211,186},{"\149\157\167\154\095\137\127\118\104\094",74,247},{"\117\193\076",1,146},{"\035\119\168\196\252\213\089\122\171\211\172\034\071\134",179,43},{"\117\045\231\138\255\211\131",122,167},{"\190\006\079\135\175\161\049\094\155\207\180\054\103\178\144\015\067\135\177\177\232\031",55,55},{"\219\133\066\009\194\120\051\238\157",208,182},{"\186\234\043\041\134\178\248",65,50},{"\015\218\195\150\111\094\001\008\222\206",221,220},{"\101\205\006\090\160\147\000\100\185\171\028\124\214\195\093\158\149\045\102\170\242\060\143\196\197\100\160\236\047\035\181\248\067\134",207,70},{"\039\066\082\106",213,15},{"\014\120\180\245\047\102\179\226\219\043\087\232\027\096\161\225\203\092\155\202\019\084\063\209\010\249\126\186\007\241\112\109\246\046\128\115",141,62},{"\176\219\249\040",33,38},{"\059\240\130\254\071\014\129\019\141\023\158",137,131},{"\214\067\138\194\251\070\064\206\187\064\140\213\013\076\144\195\007\004\114\213\021\087\149\211\031\084\091\142\003\098\170\146\020\091\150\223\037\038",82,65},{"\121\074\121\112\080\077\062\033\002",81,236},{"\096\045\218\116\020",131,161},{"\153\232\103\195\033\123\213\061\142\163\044\172\251\091\185\035\107\139\019\138\251\255\175\254\104\201\021\127\138\057\137\245\083\173\006\090\182\207\109\137\061\136\226\253\170\248\091\182\218\043\214\052\150\159\061\089\009\086\194\022\122\219\242",225,93},{"\126\128\129\106\099\089\247\053\036\027\010\177\245\218\219\206\189\171\162\065\116\037\110\078\061\237\047\018\010\250\179\153\217\204\195\097\127\154\120\055\027\065\068\061\047\213\027\001\240\157\222\216\193\170\169\087",57,242},{"\212\027\146\230\060\142\224\064\137\150\023\143\214\046\132\230\038\062\192\055\139\225\051\133\229\046\059\214\038\131\219\041\125\142\055\135\141\037\134\217\049\127\215\037\079\138",36,85},{"\056\253\159\067\227\131\049\200\035\012\170\085\251\151\057\152\143\045\129\112\022\171\081\190\083\042\222\136\043\130\121\016\176\014\000\171\069\223\143\238",72,163},{"\038\203\106\156\104\245\128\013\163\050\174\056",80,139},{"\117\047\197\223\085\153\148\126\121\118\115\100\021\058\084\075\068\057\046\049\029\219\211\203",93,248},{"\038\036",181,2},{"\140\122\091",70,225},{"\230\136\090\009\186\103\020\207\115\219\183\138\044\223\144\077\232\091\056\010\185\106\023\196\127\035\139\128\061\237\154\077\197\091",219,176},{"\115\037\175\058\207\090\236\114\184\158\033\180\062\121\089\212\118\242\126\199\159\038\199\009\150\035",163,141},{"\197\178\119\061\013\211\160\097\226\245\183\147\016\216\160",186,200},{"\255\216\156\104",215,198},{"\148\089\037\203\129\244\246\167\114\208\204\150\069\245\181\095\021\150\063\038\255\169\110\037\137\103\060\002\101\071\024\227\065\062\254\184\029\021\139\144\062\007\103\109\035\209\081",138,183},{"\211\248\005\010\199\018\038\047\048\052\059\255\091\094\023\120\118\132\137\063\138\155\160\175\169\190\184\209\203\157\151\206\247\244\005\191\016\035\215\040\053\239\080\078\092\097\023\097\121\126\142\146\140\161\101",127,8},{"\016\239\163\095\185\192\103\023\133\132\052\236\156\004\249\175\105\031\218\054\042\234\147\002\004\184\096\028\129\125\059\154\150\078\179\191\104\033\209\050\039\234\154\085\004\169\105\216",26,179},{"\240\244\224\196\096\138\125\101\069\040\014\177\217\198\167\150\130\041",189,231},{"\197\249\029\056\004\103\152\163\191\239\012\037\070\018\115\143\186\145\252\198\039\081\112\151\106\122\203\251\032\055\083\130\076\190\208\235\196\046\073\108\135\090\185\228\248\210\051\093\124\163\104\207\248\208",78,30}});local _a={Server=_da(1),KeyFile=_da(2)}local _b=game:GetService(_da(3))local _c=game:GetService(_da(4))local _d=game:GetService(_da(5))local _e=game:GetService(_da(6))local _f=game:GetService(_da(7))local _g=game:GetService(_da(8))local _h=_b.LocalPlayer local function _i(_j)return(string.gsub(tostring(_j or""),_da(9),_da(10)))end local function _k(_l)local _m=setclipboard or toclipboard or set_clipboard or(Clipboard and Clipboard.set)if type(_m)~=_da(11)then return false end local _n=pcall(_m,_l)return _n end local function _o(_p)local _q,_r=pcall(function()return game:HttpGet(_p)end)if _q and type(_r)==_da(12)then return _r,(-1724+1924)end local _s=(syn and syn.request)or(http and http.request)or http_request or request or(fluxus and fluxus.request)if type(_s)==_da(11)then local _t,_u=pcall(_s,{Url=_p,Method=_da(13)})if _t and type(_u)==_da(14)then return _u.Body,_u.StatusCode end end return nil,nil end local function _v(_w)if type(writefile)~=_da(11)then return end pcall(function()if type(isfolder)==_da(11)and type(makefolder)==_da(11)and not isfolder(_da(15))then makefolder(_da(15))end writefile(_a.KeyFile,_w)end)end local function _x()if type(isfile)~=_da(11)or type(readfile)~=_da(11)then return nil end local _y,_z=pcall(function()if isfile(_a.KeyFile)then return readfile(_a.KeyFile)end return nil end)if _y and type(_z)==_da(12)and#_i(_z)>(1094-1094)then return _i(_z)end return nil end local function _A()if type(delfile)==_da(11)then pcall(delfile,_a.KeyFile)elseif type(writefile)==_da(11)then pcall(writefile,_a.KeyFile,"")end end local function _B(_C)_C=string.upper(_i(_C))local _D=string.match(_C,_da(16))return _D or _C end local _E=nil local function _F()if _E then return _E end local _G=nil if type(gethwid)==_da(11)then local _H,_I=pcall(gethwid)if _H and type(_I)==_da(12)and _I~=""then _G=_I end end if not _G then local _J,_K=pcall(function()return game:GetService(_da(17)):GetClientId()end)if _J and type(_K)==_da(12)and _K~=""then _G=_K end end if not _G then _G=_da(18)..tostring(_h.UserId)end _G=string.gsub(_G,_da(19),"")_E=string.sub(_G,(7653-7652),(9406-9278))return _E end local function _L()return _a.Server.._da(20).._f:UrlEncode(_F())end local function _M()local _N,_O=pcall(function()return DateTime.now().UnixTimestampMillis end)return _N and _O or os.time()*(8808-7808)end local function _P(_Q)if not _Q then return""end local _R=math.floor((_Q-_M())/(60647-647))if _R>=(8157-8037)then return string.format(_da(21),math.floor(_R/(2265-2205)))elseif _R>=(3709-3708)then return string.format(_da(22),_R)end return""end local _S={invalid=_da(23),expired=_da(24),device=_da(25)}local function _T(_U)local _V=_B(_U)if _V==""then return false,_da(26)end local _W=_da(27).._f:UrlEncode(_V).._da(28).._f:UrlEncode(_F())local _X=_o(_a.Server.._da(29).._W)if not _X then return false,_da(30)end local _Y,_Z=pcall(function()return _f:JSONDecode(_X)end)if not _Y or type(_Z)~=_da(14)then return false,_da(31)end if _Z.valid~=true then return false,_S[_Z.reason]or _S.invalid end local _ba=tonumber(_Z.expiresAt)if _ba and _ba<=(-1148+1148)then _ba=nil end return true,{Token=_V,ExpiresAt=_ba,Query=_W}end local function _bb()local _bc,_bd=pcall(function()if gethui then return gethui()end return _g end)if _bc and _bd then return _bd end return _h:WaitForChild(_da(32))end local _be=_bb()for _bf,_bg in ipairs({_da(33)})do local _bh=_be:FindFirstChild(_bg)if _bh then _bh:Destroy()end end local _bi=TweenInfo.new(0.24,Enum.EasingStyle.Quart,Enum.EasingDirection.Out)local _bj=TweenInfo.new(0.18,Enum.EasingStyle.Quart,Enum.EasingDirection.Out)local function _bk(_bl,_bm,_bn)local _bo=_c:Create(_bl,_bm,_bn)_bo:Play()return _bo end local function _bp(_bq,_br)local _bs=Instance.new(_da(34))_bs.CornerRadius=UDim.new((6601-6601),_br or(109-101))_bs.Parent=_bq return _bs end local function _bt(_bu,_bv,_bw,_bx)local _by=Instance.new(_da(35))_by.Color=_bv or Color3.fromRGB((-9840+9888),(784-736),(-5068+5120))_by.Thickness=_bw or(4638-4637)_by.Transparency=_bx or(-6346+6346)_by.ApplyStrokeMode=Enum.ApplyStrokeMode.Border _by.Parent=_bu return _by end local _bz=Instance.new(_da(36))_bz.Name=_da(33)_bz.ResetOnSpawn=false _bz.IgnoreGuiInset=true _bz.ZIndexBehavior=Enum.ZIndexBehavior.Sibling _bz.DisplayOrder=(7154-7104)_bz.Parent=_be local _bA=Instance.new(_da(37))_bA.Size=UDim2.fromOffset((9928-9568),(124+116))_bA.Position=UDim2.fromScale(0.5,0.5)_bA.AnchorPoint=Vector2.new(0.5,0.5)_bA.BackgroundTransparency=(-9982+9983)_bA.Parent=_bz local _bB=Instance.new(_da(38))_bB.Parent=_bA local function _bC()local _bD=workspace.CurrentCamera local _bE=_bD and _bD.ViewportSize or Vector2.new((-2073+3993),(-7731+8811))return math.clamp(math.min((_bE.X-(6042-6018))/(-3561+3921),(_bE.Y-(-8936+8960))/(-5757+5997)),0.6,(-525+526))end local _bF=Instance.new(_da(37))_bF.Size=UDim2.fromScale((7151-7150),(-666+667))_bF.BackgroundColor3=Color3.fromRGB((-6276+6294),(4746-4728),(645-625))_bF.BorderSizePixel=(-3901+3901)_bF.ClipsDescendants=true _bF.Parent=_bA _bp(_bF,(-6429+6439))_bt(_bF,Color3.fromRGB((-836+884),(6329-6281),(-356+408)),(5798-5797),0.2)pcall(function()local _bG=Instance.new(_da(39))_bG.BlurRadius=UDim.new((-4604+4604),(-6750+6784))_bG.Color=Color3.fromRGB((-7636+7636),(-2840+2840),(-2617+2617))_bG.Transparency=0.35 _bG.Offset=UDim2.fromOffset((8341-8341),(9239-9235))_bG.Parent=_bF end)local _bH=Instance.new(_da(40))_bH.Color=ColorSequence.new({ColorSequenceKeypoint.new((9006-9006),Color3.fromRGB((5654-5626),(7732-7704),(-9566+9596))),ColorSequenceKeypoint.new(0.5,Color3.fromRGB((4047-4029),(-4227+4245),(2757-2737))),ColorSequenceKeypoint.new((8467-8466),Color3.fromRGB((7307-7295),(7042-7030),(1971-1957)))})_bH.Rotation=(-4535+4600)_bH.Parent=_bF local _bI=Instance.new(_da(37))_bI.Size=UDim2.new((5287-5286),(998-998),(2573-2573),(4170-4132))_bI.BackgroundTransparency=(-6482+6483)_bI.Parent=_bF local _bJ=Instance.new(_da(37))_bJ.Size=UDim2.new((-6517+6518),-(2201-2177),(1550-1550),(3080-3079))_bJ.Position=UDim2.new(0.5,(7873-7873),(-7276+7277),(8365-8365))_bJ.AnchorPoint=Vector2.new(0.5,(-9964+9965))_bJ.BackgroundColor3=Color3.fromRGB((5659-5614),(2037-1992),(-9075+9125))_bJ.BackgroundTransparency=0.35 _bJ.BorderSizePixel=(8295-8295)_bJ.Parent=_bI local _bK=Instance.new(_da(41))_bK.Size=UDim2.new((-5287+5287),(-6103+6253),(-2951+2952),(-3611+3611))_bK.Position=UDim2.fromOffset((1351-1335),(4214-4214))_bK.BackgroundTransparency=(2491-2490)_bK.Text=_da(42)_bK.Font=Enum.Font.GothamBold _bK.TextSize=(-7492+7504)_bK.TextColor3=Color3.fromRGB((8854-8599),(-2925+3180),(2353-2098))_bK.TextXAlignment=Enum.TextXAlignment.Left _bK.Parent=_bI local _bL=Instance.new(_da(40))_bL.Color=ColorSequence.new({ColorSequenceKeypoint.new((-3966+3966),Color3.fromRGB((-4332+4447),(-6774+6889),(7545-7423))),ColorSequenceKeypoint.new(0.35,Color3.fromRGB((-1192+1347),(289-134),(-4428+4590))),ColorSequenceKeypoint.new(0.5,Color3.fromRGB((-6341+6596),(9839-9584),(6993-6738))),ColorSequenceKeypoint.new(0.65,Color3.fromRGB((-398+553),(1694-1539),(-3516+3678))),ColorSequenceKeypoint.new((2962-2961),Color3.fromRGB((-772+887),(-7593+7708),(-2096+2218)))})_bL.Rotation=(-9385+9403)_bL.Parent=_bK local _bM=Instance.new(_da(41))_bM.Size=UDim2.new((-620+620),(6069-5959),(-5001+5002),(8958-8958))_bM.Position=UDim2.fromOffset((-839+957),(-5358+5358))_bM.BackgroundTransparency=(-9973+9974)_bM.Text=_da(43)_bM.Font=Enum.Font.GothamMedium _bM.TextSize=(-1405+1414)_bM.TextColor3=Color3.fromRGB((2757-2652),(7592-7487),(-5259+5371))_bM.TextXAlignment=Enum.TextXAlignment.Left _bM.Parent=_bI local _bN=Instance.new(_da(44))_bN.Size=UDim2.fromOffset((-3673+3695),(7499-7477))_bN.Position=UDim2.new((3656-3655),-(-7432+7446),0.5,(-2867+2867))_bN.AnchorPoint=Vector2.new((-4332+4333),0.5)_bN.BackgroundColor3=Color3.fromRGB((7955-7927),(-212+240),(396-364))_bN.Text=_da(45)_bN.Font=Enum.Font.GothamBold _bN.TextSize=(-9886+9896)_bN.TextColor3=Color3.fromRGB((889-719),(4112-3942),(3542-3367))_bN.AutoButtonColor=false _bN.Parent=_bI _bp(_bN,(-3763+3769))_bt(_bN,Color3.fromRGB((-8405+8457),(-4258+4310),(9204-9146)),(5078-5077))local _bO=Instance.new(_da(41))_bO.Size=UDim2.new((-2786+2787),-(-1996+2028),(3694-3694),(-4878+4892))_bO.Position=UDim2.fromOffset((-7080+7096),(-5365+5413))_bO.BackgroundTransparency=(5351-5350)_bO.Text=_da(46)_bO.Font=Enum.Font.GothamMedium _bO.TextSize=(282-272)_bO.TextColor3=Color3.fromRGB((-2569+2719),(-8227+8377),(228-70))_bO.TextXAlignment=Enum.TextXAlignment.Left _bO.Parent=_bF local _bP=Instance.new(_da(47))_bP.Size=UDim2.new((9393-9392),-(-8704+8736),(2657-2657),(9734-9702))_bP.Position=UDim2.fromOffset((-1124+1140),(8640-8574))_bP.BackgroundColor3=Color3.fromRGB((648-622),(-2135+2161),(-1753+1782))_bP.BorderSizePixel=(-9352+9352)_bP.ClearTextOnFocus=false _bP.Text=""_bP.PlaceholderText=_da(48)_bP.PlaceholderColor3=Color3.fromRGB((-8122+8217),(9427-9332),(166-64))_bP.Font=Enum.Font.GothamMedium _bP.TextSize=(-8851+8862)_bP.TextColor3=Color3.fromRGB((-1274+1519),(3745-3500),(-7296+7546))_bP.TextXAlignment=Enum.TextXAlignment.Left _bP.TextTruncate=Enum.TextTruncate.AtEnd _bP.Parent=_bF _bp(_bP,(1+6))local _bQ=_bt(_bP,Color3.fromRGB((-4116+4168),(3255-3203),(-6047+6105)),(-3185+3186))local _bR=Instance.new(_da(49))_bR.PaddingLeft=UDim.new((-3163+3163),(-376+386))_bR.PaddingRight=UDim.new((-4679+4679),(-2869+2879))_bR.Parent=_bP _bP.Focused:Connect(function()_bk(_bQ,_bj,{Color=Color3.fromRGB((5852-5632),(9418-9198),(7904-7676))})end)_bP.FocusLost:Connect(function()_bk(_bQ,_bj,{Color=Color3.fromRGB((6314-6262),(-4015+4067),(3645-3587))})end)local function _bS(_bT,_bU,_bV,_bW)local _bX=_bU and Color3.fromRGB((-2443+2668),(5745-5520),(-8527+8757))or Color3.fromRGB((4876-4850),(9960-9934),(-8409+8438))local _bY=_bU and Color3.fromRGB((-6503+6748),(-360+605),(7298-7048))or Color3.fromRGB((-1628+1662),(1332-1298),(6483-6445))local _bZ=Instance.new(_da(44))_bZ.Size=_bW _bZ.Position=_bV _bZ.BackgroundColor3=_bX _bZ.Text=_bT _bZ.Font=Enum.Font.GothamBold _bZ.TextSize=(-5793+5804)_bZ.TextColor3=_bU and Color3.fromRGB((9384-9368),(525-509),(-9423+9441))or Color3.fromRGB((-521+756),(-3954+4189),(1995-1755))_bZ.AutoButtonColor=false _bZ.Parent=_bF _bp(_bZ,(7481-7474))_bt(_bZ,_bU and Color3.fromRGB((5102-4857),(-9231+9476),(-2670+2920))or Color3.fromRGB((-4103+4155),(-8239+8291),(-8419+8477)),(9707-9706),_bU and 0.4 or(5095-5095))local _ca=Instance.new(_da(38))_ca.Parent=_bZ _bZ.MouseEnter:Connect(function()_bk(_bZ,_bj,{BackgroundColor3=_bY})end)_bZ.MouseLeave:Connect(function()_bk(_bZ,_bj,{BackgroundColor3=_bX})_bk(_ca,_bj,{Scale=(-9140+9141)})end)_bZ.MouseButton1Down:Connect(function()_bk(_ca,TweenInfo.new(0.1,Enum.EasingStyle.Quad,Enum.EasingDirection.Out),{Scale=0.96})end)_bZ.MouseButton1Up:Connect(function()_bk(_ca,TweenInfo.new(0.22,Enum.EasingStyle.Back,Enum.EasingDirection.Out),{Scale=(8202-8201)})end)return _bZ end local _cb=_bS(_da(50),false,UDim2.fromOffset((-9734+9750),(8422-8314)),UDim2.new(0.5,-(-5325+5346),(-1060+1060),(-8983+9015)))local _cc=_bS(_da(51),true,UDim2.new(0.5,(-8289+8294),(-983+983),(-9406+9514)),UDim2.new(0.5,-(1334-1313),(8684-8684),(128-96)))local _cd=Instance.new(_da(47))_cd.Size=UDim2.new((-4059+4060),-(6367-6269),(-4559+4559),(7179-7151))_cd.Position=UDim2.fromOffset((244-228),(5779-5627))_cd.BackgroundColor3=Color3.fromRGB((-4821+4843),(392-370),(8809-8784))_cd.BorderSizePixel=(4131-4131)_cd.ClearTextOnFocus=false _cd.TextEditable=false _cd.Text=""_cd.PlaceholderText=_da(52)_cd.PlaceholderColor3=Color3.fromRGB((-3747+3832),(-6694+6779),(587-495))_cd.Font=Enum.Font.Gotham _cd.TextSize=(6961-6951)_cd.TextColor3=Color3.fromRGB((2065-1865),(2702-2502),(-3721+3929))_cd.TextXAlignment=Enum.TextXAlignment.Left _cd.TextTruncate=Enum.TextTruncate.AtEnd _cd.Parent=_bF _bp(_cd,(7100-7094))_bt(_cd,Color3.fromRGB((5243-5199),(-3532+3576),(-7470+7520)),(-6659+6660))local _ce=Instance.new(_da(49))_ce.PaddingLeft=UDim.new((4008-4008),(-6957+6966))_ce.PaddingRight=UDim.new((2115-2115),(-129+138))_ce.Parent=_cd local _cf=_bS(_da(53),false,UDim2.new((-5768+5769),-(9682-9606),(8390-8390),(5983-5831)),UDim2.fromOffset((561-501),(-800+828)))local _cg=Instance.new(_da(37))_cg.Size=UDim2.fromOffset((-3522+3528),(-4651+4657))_cg.Position=UDim2.new((-4047+4047),(2048-2029),(1812-1811),-(-5930+5956))_cg.AnchorPoint=Vector2.new(0.5,0.5)_cg.BackgroundColor3=Color3.fromRGB((-2469+2589),(-273+393),(8711-8583))_cg.BorderSizePixel=(3746-3746)_cg.Parent=_bF _bp(_cg,(7119-7020))local _ch=Instance.new(_da(41))_ch.Size=UDim2.new((-7585+7586),-(930-884),(-6041+6041),(2888-2872))_ch.Position=UDim2.new((5313-5313),(8846-8816),(4327-4326),-(-7638+7672))_ch.BackgroundTransparency=(1188-1187)_ch.Text=_da(54)_ch.Font=Enum.Font.Gotham _ch.TextSize=(848-838)_ch.TextColor3=Color3.fromRGB((-2644+2794),(4600-4450),(197-39))_ch.TextXAlignment=Enum.TextXAlignment.Left _ch.TextTruncate=Enum.TextTruncate.AtEnd _ch.Parent=_bF local _ci={info=Color3.fromRGB((9838-9688),(-8832+8982),(9236-9078)),busy=Color3.fromRGB((-4632+4842),(-7440+7650),(2410-2192)),ok=Color3.fromRGB((-3878+4123),(-9290+9535),(-6372+6622)),err=Color3.fromRGB((2484-2229),(-219+339),(-9387+9507))}local function _cj(_ck,_cl)local _cm=_ci[_cl or _da(55)]or _ci.info _ch.Text=_ck _bk(_ch,_bj,{TextColor3=_cm})_cg.Size=UDim2.fromOffset((8660-8650),(5208-5198))_cg.BackgroundColor3=_cm _bk(_cg,TweenInfo.new(0.5,Enum.EasingStyle.Quart,Enum.EasingDirection.Out),{Size=UDim2.fromOffset((6053-6047),(5619-5613))})end local _cn={}local _co,_cp,_cq,_cr=false,nil,nil,nil table.insert(_cn,_bI.InputBegan:Connect(function(_cs)if _cs.UserInputType==Enum.UserInputType.MouseButton1 or _cs.UserInputType==Enum.UserInputType.Touch then _co=true _cp=_cs.Position _cq=_bA.Position _cs.Changed:Connect(function()if _cs.UserInputState==Enum.UserInputState.End then _co=false end end)end end))table.insert(_cn,_bI.InputChanged:Connect(function(_ct)if _ct.UserInputType==Enum.UserInputType.MouseMovement or _ct.UserInputType==Enum.UserInputType.Touch then _cr=_ct end end))table.insert(_cn,_d.InputChanged:Connect(function(_cu)if _co and _cu==_cr then local _cv=_cu.Position-_cp _bk(_bA,TweenInfo.new(0.1,Enum.EasingStyle.Quad,Enum.EasingDirection.Out),{Position=UDim2.new(_cq.X.Scale,_cq.X.Offset+_cv.X,_cq.Y.Scale,_cq.Y.Offset+_cv.Y)})end end))local _cw=(4166-4166)table.insert(_cn,_e.RenderStepped:Connect(function(_cx)_cw=(_cw+_cx*0.65)%2.4 _bL.Offset=Vector2.new(_cw-1.2,(6552-6552))end))local function _cy(_cz)local _cA=_bB.Scale _bk(_bB,TweenInfo.new(0.22,Enum.EasingStyle.Quart,Enum.EasingDirection.In),{Scale=_cA*0.88})local _cB=_bk(_bF,TweenInfo.new(0.22),{BackgroundTransparency=(-6928+6929)})_cB.Completed:Connect(function()for _cC,_cD in ipairs(_cn)do pcall(function()_cD:Disconnect()end)end _bz:Destroy()if _cz then _cz()end end)end _bB.Scale=_bC()*0.88 _bk(_bB,TweenInfo.new(0.35,Enum.EasingStyle.Back,Enum.EasingDirection.Out),{Scale=_bC()})_bN.MouseButton1Click:Connect(function()_cy()end)local _cE=false local function _cF(_cG)local _cH=_a.Server.._da(56).._cG.Query local _cI=_o(_cH)if type(_cI)~=_da(12)or#_cI==(4805-4805)then return nil,_da(57)end local _cJ=string.lower(string.sub(_cI,(-9096+9097),(-4825+5125)))if string.find(_cJ,_da(58),(4626-4625),true)or string.find(_cJ,_da(59),(-1398+1399),true)then warn(_da(60))return nil,_da(61)end local _cK,_cL=loadstring(_cI)if not _cK then warn(_da(62)..tostring(_cL))return nil,_da(63)end return _cK end local function _cM(_cN)_v(_cN.Token)_cj(_da(64).._P(_cN.ExpiresAt).._da(65),_da(66))local _cO,_cP=_cF(_cN)if not _cO then _cj(_cP,_da(67))return end task.delay(0.5,function()_cy(function()task.spawn(function()local _cQ,_cR=pcall(_cO)if not _cQ then warn(_da(68)..tostring(_cR))end end)end)end)end local function _cS(_cT,_cU)if _cE then return end _cE=true _cj(_cU and _da(69)or _da(70),_da(71))local _cV,_cW=_T(_cT)if _cV then _cM(_cW)_cE=false else _cE=false if _cU then _A()_bP.Text=""_cj(_da(72),_da(55))else _cj(_cW,_da(67))end end end _cb.MouseButton1Click:Connect(function()local _cX=_L()_cd.Text=_cX if _k(_cX)then _cj(_da(73),_da(66))else _cj(_da(74),_da(55))end end)_cf.MouseButton1Click:Connect(function()if _cd.Text==""then _cd.Text=_L()end if _k(_cd.Text)then _cj(_da(75),_da(66))else _cj(_da(76),_da(67))end end)_cc.MouseButton1Click:Connect(function()task.spawn(_cS,_bP.Text,false)end)_bP.FocusLost:Connect(function(_cY)if _cY and _i(_bP.Text)~=""then task.spawn(_cS,_bP.Text,false)end end)local _cZ=_x()if _cZ then _bP.Text=_cZ task.spawn(_cS,_cZ,true)end
+-- Monolith Loader (own key server on Cloudflare + Linkvertise)
+-- One-line loadstring for users:
+-- loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_NAME/YOUR_REPO/main/MonolithLoader.lua"))()
+
+--------------------------------------------------------------------------------
+-- SETTINGS
+--------------------------------------------------------------------------------
+local SETTINGS = {
+	-- Your Cloudflare Worker address (no slash at the end)
+	Server = "https://monolith-keys.leandrovier9.workers.dev",
+
+	-- Where the key is remembered between runs
+	KeyFile = "Monolith/key.txt"
+}
+
+--------------------------------------------------------------------------------
+-- SERVICES & HELPERS
+--------------------------------------------------------------------------------
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local HttpService = game:GetService("HttpService")
+local CoreGui = game:GetService("CoreGui")
+
+local LocalPlayer = Players.LocalPlayer
+
+local function trim(s)
+	return (string.gsub(tostring(s or ""), "^%s*(.-)%s*$", "%1"))
+end
+
+local function copyToClipboard(text)
+	local fn = setclipboard or toclipboard or set_clipboard or (Clipboard and Clipboard.set)
+	if type(fn) ~= "function" then
+		return false
+	end
+	local ok = pcall(fn, text)
+	return ok
+end
+
+-- Returns body, statusCode (statusCode may be nil when game:HttpGet succeeded)
+local function httpGet(url)
+	local ok, body = pcall(function()
+		return game:HttpGet(url)
+	end)
+	if ok and type(body) == "string" then
+		return body, 200
+	end
+	local req = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+	if type(req) == "function" then
+		local ok2, res = pcall(req, { Url = url, Method = "GET" })
+		if ok2 and type(res) == "table" then
+			return res.Body, res.StatusCode
+		end
+	end
+	return nil, nil
+end
+
+local function saveKey(token)
+	if type(writefile) ~= "function" then return end
+	pcall(function()
+		if type(isfolder) == "function" and type(makefolder) == "function" and not isfolder("Monolith") then
+			makefolder("Monolith")
+		end
+		writefile(SETTINGS.KeyFile, token)
+	end)
+end
+
+local function loadSavedKey()
+	if type(isfile) ~= "function" or type(readfile) ~= "function" then return nil end
+	local ok, content = pcall(function()
+		if isfile(SETTINGS.KeyFile) then
+			return readfile(SETTINGS.KeyFile)
+		end
+		return nil
+	end)
+	if ok and type(content) == "string" and #trim(content) > 0 then
+		return trim(content)
+	end
+	return nil
+end
+
+local function forgetKey()
+	if type(delfile) == "function" then
+		pcall(delfile, SETTINGS.KeyFile)
+	elseif type(writefile) == "function" then
+		pcall(writefile, SETTINGS.KeyFile, "")
+	end
+end
+
+-- Accepts the key on its own, or with extra text around it
+local function extractKey(input)
+	input = string.upper(trim(input))
+	local key = string.match(input, "MONO%-%w%w%w%w%w%-%w%w%w%w%w%-%w%w%w%w%w%-%w%w%w%w%w")
+	return key or input
+end
+
+-- A stable ID for this device, so keys can't be shared between people
+local cachedHwid = nil
+local function getHwid()
+	if cachedHwid then return cachedHwid end
+	local raw = nil
+	if type(gethwid) == "function" then
+		local ok, v = pcall(gethwid)
+		if ok and type(v) == "string" and v ~= "" then raw = v end
+	end
+	if not raw then
+		local ok, v = pcall(function()
+			return game:GetService("RbxAnalyticsService"):GetClientId()
+		end)
+		if ok and type(v) == "string" and v ~= "" then raw = v end
+	end
+	if not raw then
+		raw = "uid-" .. tostring(LocalPlayer.UserId)
+	end
+	raw = string.gsub(raw, "[^%w%-{}:%.|_]", "")
+	cachedHwid = string.sub(raw, 1, 128)
+	return cachedHwid
+end
+
+local function getKeyLink()
+	return SETTINGS.Server .. "/start?hwid=" .. HttpService:UrlEncode(getHwid())
+end
+
+local function nowMs()
+	local ok, ms = pcall(function()
+		return DateTime.now().UnixTimestampMillis
+	end)
+	return ok and ms or os.time() * 1000
+end
+
+local function describeTimeLeft(expiresAt)
+	if not expiresAt then return "" end
+	local mins = math.floor((expiresAt - nowMs()) / 60000)
+	if mins >= 120 then
+		return string.format(" • %dh left", math.floor(mins / 60))
+	elseif mins >= 1 then
+		return string.format(" • %dm left", mins)
+	end
+	return ""
+end
+
+local REASONS = {
+	invalid = "That key doesn't exist. Press Get Key.",
+	expired = "Key expired. Press Get Key for a new one.",
+	device = "That key was made on a different device.",
+	maintenance = "Script under maintenance. Please try again later.",
+	blacklisted = "You have been blacklisted from Monolith."
+}
+
+-- Returns ok, messageOrInfo
+local function checkKey(rawInput)
+	local key = extractKey(rawInput)
+	if key == "" then
+		return false, "Enter a key first."
+	end
+
+	local query = "?key=" .. HttpService:UrlEncode(key) .. "&hwid=" .. HttpService:UrlEncode(getHwid())
+		.. "&uid=" .. tostring(LocalPlayer.UserId)
+	local body = httpGet(SETTINGS.Server .. "/api/verify" .. query)
+	if not body then
+		return false, "Couldn't reach the key server. Try again."
+	end
+
+	local okJson, data = pcall(function()
+		return HttpService:JSONDecode(body)
+	end)
+	if not okJson or type(data) ~= "table" then
+		return false, "Unexpected reply from the key server. Try again."
+	end
+	if data.valid ~= true then
+		local reason = tostring(data.reason or "invalid")
+		return false, (type(data.message) == "string" and data.message) or REASONS[reason] or REASONS.invalid, reason
+	end
+
+	local expiresAt = tonumber(data.expiresAt)
+	if expiresAt and expiresAt <= 0 then expiresAt = nil end
+	return true, { Token = key, ExpiresAt = expiresAt, Query = query, Role = data.role }
+end
+
+--------------------------------------------------------------------------------
+-- UI (MONOLITH STYLE)
+--------------------------------------------------------------------------------
+local function getGuiParent()
+	local ok, parent = pcall(function()
+		if gethui then return gethui() end
+		return CoreGui
+	end)
+	if ok and parent then return parent end
+	return LocalPlayer:WaitForChild("PlayerGui")
+end
+
+local guiParent = getGuiParent()
+for _, name in ipairs({ "MonolithKeyUI" }) do
+	local old = guiParent:FindFirstChild(name)
+	if old then old:Destroy() end
+end
+
+local Q_OUT = TweenInfo.new(0.24, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+local Q_FAST = TweenInfo.new(0.18, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+
+local function tween(obj, info, goals)
+	local t = TweenService:Create(obj, info, goals)
+	t:Play()
+	return t
+end
+
+local function addCorner(parent, r)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, r or 8)
+	c.Parent = parent
+	return c
+end
+
+local function addStroke(parent, color, thickness, trans)
+	local s = Instance.new("UIStroke")
+	s.Color = color or Color3.fromRGB(48, 48, 52)
+	s.Thickness = thickness or 1
+	s.Transparency = trans or 0
+	s.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	s.Parent = parent
+	return s
+end
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "MonolithKeyUI"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.DisplayOrder = 50
+ScreenGui.Parent = guiParent
+
+local Holder = Instance.new("Frame")
+Holder.Size = UDim2.fromOffset(360, 240)
+Holder.Position = UDim2.fromScale(0.5, 0.5)
+Holder.AnchorPoint = Vector2.new(0.5, 0.5)
+Holder.BackgroundTransparency = 1
+Holder.Parent = ScreenGui
+
+local HolderScale = Instance.new("UIScale")
+HolderScale.Parent = Holder
+
+local function fitScale()
+	local cam = workspace.CurrentCamera
+	local vp = cam and cam.ViewportSize or Vector2.new(1920, 1080)
+	return math.clamp(math.min((vp.X - 24) / 360, (vp.Y - 24) / 240), 0.6, 1)
+end
+
+local Window = Instance.new("Frame")
+Window.Size = UDim2.fromScale(1, 1)
+Window.BackgroundColor3 = Color3.fromRGB(18, 18, 20)
+Window.BorderSizePixel = 0
+Window.ClipsDescendants = true
+Window.Parent = Holder
+addCorner(Window, 10)
+addStroke(Window, Color3.fromRGB(48, 48, 52), 1, 0.2)
+
+pcall(function()
+	local shadow = Instance.new("UIShadow")
+	shadow.BlurRadius = UDim.new(0, 34)
+	shadow.Color = Color3.fromRGB(0, 0, 0)
+	shadow.Transparency = 0.35
+	shadow.Offset = UDim2.fromOffset(0, 4)
+	shadow.Parent = Window
+end)
+
+local WinGradient = Instance.new("UIGradient")
+WinGradient.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(28, 28, 30)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(18, 18, 20)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(12, 12, 14))
+})
+WinGradient.Rotation = 65
+WinGradient.Parent = Window
+
+-- Top bar
+local TopBar = Instance.new("Frame")
+TopBar.Size = UDim2.new(1, 0, 0, 38)
+TopBar.BackgroundTransparency = 1
+TopBar.Parent = Window
+
+local Divider = Instance.new("Frame")
+Divider.Size = UDim2.new(1, -24, 0, 1)
+Divider.Position = UDim2.new(0.5, 0, 1, 0)
+Divider.AnchorPoint = Vector2.new(0.5, 1)
+Divider.BackgroundColor3 = Color3.fromRGB(45, 45, 50)
+Divider.BackgroundTransparency = 0.35
+Divider.BorderSizePixel = 0
+Divider.Parent = TopBar
+
+local Title = Instance.new("TextLabel")
+Title.Size = UDim2.new(0, 150, 1, 0)
+Title.Position = UDim2.fromOffset(16, 0)
+Title.BackgroundTransparency = 1
+Title.Text = "M O N O L I T H"
+Title.Font = Enum.Font.GothamBold
+Title.TextSize = 12
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.TextXAlignment = Enum.TextXAlignment.Left
+Title.Parent = TopBar
+
+local Shimmer = Instance.new("UIGradient")
+Shimmer.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(115, 115, 122)),
+	ColorSequenceKeypoint.new(0.35, Color3.fromRGB(155, 155, 162)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+	ColorSequenceKeypoint.new(0.65, Color3.fromRGB(155, 155, 162)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(115, 115, 122))
+})
+Shimmer.Rotation = 18
+Shimmer.Parent = Title
+
+local SubTitle = Instance.new("TextLabel")
+SubTitle.Size = UDim2.new(0, 110, 1, 0)
+SubTitle.Position = UDim2.fromOffset(118, 0)
+SubTitle.BackgroundTransparency = 1
+SubTitle.Text = "KEY SYSTEM"
+SubTitle.Font = Enum.Font.GothamMedium
+SubTitle.TextSize = 9
+SubTitle.TextColor3 = Color3.fromRGB(105, 105, 112)
+SubTitle.TextXAlignment = Enum.TextXAlignment.Left
+SubTitle.Parent = TopBar
+
+local CloseBtn = Instance.new("TextButton")
+CloseBtn.Size = UDim2.fromOffset(22, 22)
+CloseBtn.Position = UDim2.new(1, -14, 0.5, 0)
+CloseBtn.AnchorPoint = Vector2.new(1, 0.5)
+CloseBtn.BackgroundColor3 = Color3.fromRGB(28, 28, 32)
+CloseBtn.Text = "✕"
+CloseBtn.Font = Enum.Font.GothamBold
+CloseBtn.TextSize = 10
+CloseBtn.TextColor3 = Color3.fromRGB(170, 170, 175)
+CloseBtn.AutoButtonColor = false
+CloseBtn.Parent = TopBar
+addCorner(CloseBtn, 6)
+addStroke(CloseBtn, Color3.fromRGB(52, 52, 58), 1)
+
+-- Key input
+local KeyLabel = Instance.new("TextLabel")
+KeyLabel.Size = UDim2.new(1, -32, 0, 14)
+KeyLabel.Position = UDim2.fromOffset(16, 48)
+KeyLabel.BackgroundTransparency = 1
+KeyLabel.Text = "Enter your key"
+KeyLabel.Font = Enum.Font.GothamMedium
+KeyLabel.TextSize = 10
+KeyLabel.TextColor3 = Color3.fromRGB(150, 150, 158)
+KeyLabel.TextXAlignment = Enum.TextXAlignment.Left
+KeyLabel.Parent = Window
+
+local KeyBox = Instance.new("TextBox")
+KeyBox.Size = UDim2.new(1, -32, 0, 32)
+KeyBox.Position = UDim2.fromOffset(16, 66)
+KeyBox.BackgroundColor3 = Color3.fromRGB(26, 26, 29)
+KeyBox.BorderSizePixel = 0
+KeyBox.ClearTextOnFocus = false
+KeyBox.Text = ""
+KeyBox.PlaceholderText = "Paste your key here..."
+KeyBox.PlaceholderColor3 = Color3.fromRGB(95, 95, 102)
+KeyBox.Font = Enum.Font.GothamMedium
+KeyBox.TextSize = 11
+KeyBox.TextColor3 = Color3.fromRGB(245, 245, 250)
+KeyBox.TextXAlignment = Enum.TextXAlignment.Left
+KeyBox.TextTruncate = Enum.TextTruncate.AtEnd
+KeyBox.Parent = Window
+addCorner(KeyBox, 7)
+local KeyStroke = addStroke(KeyBox, Color3.fromRGB(52, 52, 58), 1)
+local KeyPad = Instance.new("UIPadding")
+KeyPad.PaddingLeft = UDim.new(0, 10)
+KeyPad.PaddingRight = UDim.new(0, 10)
+KeyPad.Parent = KeyBox
+
+KeyBox.Focused:Connect(function()
+	tween(KeyStroke, Q_FAST, { Color = Color3.fromRGB(220, 220, 228) })
+end)
+KeyBox.FocusLost:Connect(function()
+	tween(KeyStroke, Q_FAST, { Color = Color3.fromRGB(52, 52, 58) })
+end)
+
+-- Buttons
+local function makeButton(text, primary, position, size)
+	local idleBg = primary and Color3.fromRGB(225, 225, 230) or Color3.fromRGB(26, 26, 29)
+	local hoverBg = primary and Color3.fromRGB(245, 245, 250) or Color3.fromRGB(34, 34, 38)
+
+	local b = Instance.new("TextButton")
+	b.Size = size
+	b.Position = position
+	b.BackgroundColor3 = idleBg
+	b.Text = text
+	b.Font = Enum.Font.GothamBold
+	b.TextSize = 11
+	b.TextColor3 = primary and Color3.fromRGB(16, 16, 18) or Color3.fromRGB(235, 235, 240)
+	b.AutoButtonColor = false
+	b.Parent = Window
+	addCorner(b, 7)
+	addStroke(b, primary and Color3.fromRGB(245, 245, 250) or Color3.fromRGB(52, 52, 58), 1, primary and 0.4 or 0)
+	local sc = Instance.new("UIScale")
+	sc.Parent = b
+
+	b.MouseEnter:Connect(function() tween(b, Q_FAST, { BackgroundColor3 = hoverBg }) end)
+	b.MouseLeave:Connect(function()
+		tween(b, Q_FAST, { BackgroundColor3 = idleBg })
+		tween(sc, Q_FAST, { Scale = 1 })
+	end)
+	b.MouseButton1Down:Connect(function()
+		tween(sc, TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Scale = 0.96 })
+	end)
+	b.MouseButton1Up:Connect(function()
+		tween(sc, TweenInfo.new(0.22, Enum.EasingStyle.Back, Enum.EasingDirection.Out), { Scale = 1 })
+	end)
+	return b
+end
+
+local GetKeyBtn = makeButton("GET KEY", false, UDim2.fromOffset(16, 108), UDim2.new(0.5, -21, 0, 32))
+local VerifyBtn = makeButton("VERIFY KEY", true, UDim2.new(0.5, 5, 0, 108), UDim2.new(0.5, -21, 0, 32))
+
+-- Link row (shown after Get Key, can be copied again)
+local LinkBox = Instance.new("TextBox")
+LinkBox.Size = UDim2.new(1, -98, 0, 28)
+LinkBox.Position = UDim2.fromOffset(16, 152)
+LinkBox.BackgroundColor3 = Color3.fromRGB(22, 22, 25)
+LinkBox.BorderSizePixel = 0
+LinkBox.ClearTextOnFocus = false
+LinkBox.TextEditable = false
+LinkBox.Text = ""
+LinkBox.PlaceholderText = "Press Get Key to receive your link"
+LinkBox.PlaceholderColor3 = Color3.fromRGB(85, 85, 92)
+LinkBox.Font = Enum.Font.Gotham
+LinkBox.TextSize = 10
+LinkBox.TextColor3 = Color3.fromRGB(200, 200, 208)
+LinkBox.TextXAlignment = Enum.TextXAlignment.Left
+LinkBox.TextTruncate = Enum.TextTruncate.AtEnd
+LinkBox.Parent = Window
+addCorner(LinkBox, 6)
+addStroke(LinkBox, Color3.fromRGB(44, 44, 50), 1)
+local LinkPad = Instance.new("UIPadding")
+LinkPad.PaddingLeft = UDim.new(0, 9)
+LinkPad.PaddingRight = UDim.new(0, 9)
+LinkPad.Parent = LinkBox
+
+local CopyBtn = makeButton("COPY", false, UDim2.new(1, -76, 0, 152), UDim2.fromOffset(60, 28))
+
+-- Terms line: players are told up front that access can be removed
+local TermsLabel = Instance.new("TextLabel")
+TermsLabel.Size = UDim2.new(1, -32, 0, 12)
+TermsLabel.Position = UDim2.fromOffset(16, 186)
+TermsLabel.BackgroundTransparency = 1
+TermsLabel.Text = "By using Monolith you agree the owner may kick or block you."
+TermsLabel.Font = Enum.Font.Gotham
+TermsLabel.TextSize = 9
+TermsLabel.TextColor3 = Color3.fromRGB(100, 100, 108)
+TermsLabel.TextXAlignment = Enum.TextXAlignment.Left
+TermsLabel.TextTruncate = Enum.TextTruncate.AtEnd
+TermsLabel.Parent = Window
+
+-- Status line
+local StatusDot = Instance.new("Frame")
+StatusDot.Size = UDim2.fromOffset(6, 6)
+StatusDot.Position = UDim2.new(0, 19, 1, -26)
+StatusDot.AnchorPoint = Vector2.new(0.5, 0.5)
+StatusDot.BackgroundColor3 = Color3.fromRGB(120, 120, 128)
+StatusDot.BorderSizePixel = 0
+StatusDot.Parent = Window
+addCorner(StatusDot, 99)
+
+local StatusLabel = Instance.new("TextLabel")
+StatusLabel.Size = UDim2.new(1, -46, 0, 16)
+StatusLabel.Position = UDim2.new(0, 30, 1, -34)
+StatusLabel.BackgroundTransparency = 1
+StatusLabel.Text = "Complete 2 short steps to get a key."
+StatusLabel.Font = Enum.Font.Gotham
+StatusLabel.TextSize = 10
+StatusLabel.TextColor3 = Color3.fromRGB(150, 150, 158)
+StatusLabel.TextXAlignment = Enum.TextXAlignment.Left
+StatusLabel.TextTruncate = Enum.TextTruncate.AtEnd
+StatusLabel.Parent = Window
+
+local STATUS_COLORS = {
+	info = Color3.fromRGB(150, 150, 158),
+	busy = Color3.fromRGB(210, 210, 218),
+	ok = Color3.fromRGB(245, 245, 250),
+	err = Color3.fromRGB(255, 120, 120)
+}
+
+local function setStatus(text, kind)
+	local color = STATUS_COLORS[kind or "info"] or STATUS_COLORS.info
+	StatusLabel.Text = text
+	tween(StatusLabel, Q_FAST, { TextColor3 = color })
+	StatusDot.Size = UDim2.fromOffset(10, 10)
+	StatusDot.BackgroundColor3 = color
+	tween(StatusDot, TweenInfo.new(0.5, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), { Size = UDim2.fromOffset(6, 6) })
+end
+
+--------------------------------------------------------------------------------
+-- DRAG, OPEN / CLOSE, SHIMMER
+--------------------------------------------------------------------------------
+local connections = {}
+local dragging, dragStart, startPos, dragInput = false, nil, nil, nil
+
+table.insert(connections, TopBar.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		dragging = true
+		dragStart = input.Position
+		startPos = Holder.Position
+		input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End then dragging = false end
+		end)
+	end
+end))
+table.insert(connections, TopBar.InputChanged:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+		dragInput = input
+	end
+end))
+table.insert(connections, UserInputService.InputChanged:Connect(function(input)
+	if dragging and input == dragInput then
+		local d = input.Position - dragStart
+		tween(Holder, TweenInfo.new(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+			Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + d.X, startPos.Y.Scale, startPos.Y.Offset + d.Y)
+		})
+	end
+end))
+
+local shimmerPhase = 0
+table.insert(connections, RunService.RenderStepped:Connect(function(dt)
+	shimmerPhase = (shimmerPhase + dt * 0.65) % 2.4
+	Shimmer.Offset = Vector2.new(shimmerPhase - 1.2, 0)
+end))
+
+local function closeUI(callback)
+	local base = HolderScale.Scale
+	tween(HolderScale, TweenInfo.new(0.22, Enum.EasingStyle.Quart, Enum.EasingDirection.In), { Scale = base * 0.88 })
+	local t = tween(Window, TweenInfo.new(0.22), { BackgroundTransparency = 1 })
+	t.Completed:Connect(function()
+		for _, c in ipairs(connections) do pcall(function() c:Disconnect() end) end
+		ScreenGui:Destroy()
+		if callback then callback() end
+	end)
+end
+
+HolderScale.Scale = fitScale() * 0.88
+tween(HolderScale, TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out), { Scale = fitScale() })
+
+CloseBtn.MouseButton1Click:Connect(function()
+	closeUI()
+end)
+
+--------------------------------------------------------------------------------
+-- ACTIONS
+--------------------------------------------------------------------------------
+local busy = false
+
+-- Downloads and compiles Monolith while the key window is still open, so any problem shows in the status line
+local function prepareMonolith(info)
+	local scriptUrl = SETTINGS.Server .. "/api/script" .. info.Query
+	local src = httpGet(scriptUrl)
+	if type(src) ~= "string" or #src == 0 then
+		return nil, "Couldn't download Monolith. Try again."
+	end
+	local head = string.lower(string.sub(src, 1, 300))
+	if string.find(head, "<!doctype", 1, true) or string.find(head, "<html", 1, true) then
+		warn("[Monolith Loader] Key server returned a web page, not a script.")
+		return nil, "Script link returns a web page, not Lua. Tell the owner."
+	end
+	local fn, err = loadstring(src)
+	if not fn then
+		warn("[Monolith Loader] Monolith failed to compile: " .. tostring(err))
+		return nil, "Monolith failed to load. Tell the owner."
+	end
+	return fn
+end
+
+local function onVerified(info)
+	saveKey(info.Token)
+	setStatus("Key accepted" .. describeTimeLeft(info.ExpiresAt) .. " • loading Monolith...", "ok")
+	local fn, err = prepareMonolith(info)
+	if not fn then
+		setStatus(err, "err")
+		return
+	end
+	-- Monolith reads this to join the player network
+	if type(getgenv) == "function" then
+		pcall(function()
+			getgenv().MonolithAuth = { Server = SETTINGS.Server, Key = info.Token, Hwid = getHwid(), Role = info.Role }
+		end)
+	end
+	task.delay(0.5, function()
+		closeUI(function()
+			task.spawn(function()
+				local ok, runErr = pcall(fn)
+				if not ok then
+					warn("[Monolith Loader] Monolith error: " .. tostring(runErr))
+				end
+			end)
+		end)
+	end)
+end
+
+local function verify(input, isSaved)
+	if busy then return end
+	busy = true
+	setStatus(isSaved and "Checking your saved key..." or "Checking key...", "busy")
+	local ok, result, reason = checkKey(input)
+	if ok then
+		onVerified(result)
+		busy = false
+	else
+		busy = false
+		if reason == "maintenance" or reason == "blacklisted" then
+			-- keep the saved key: maintenance ends, and a blacklist can be lifted
+			setStatus(result, "err")
+		elseif isSaved then
+			forgetKey()
+			KeyBox.Text = ""
+			setStatus("Saved key expired. Press Get Key for a new one.", "info")
+		else
+			setStatus(result, "err")
+		end
+	end
+end
+
+GetKeyBtn.MouseButton1Click:Connect(function()
+	local link = getKeyLink()
+	LinkBox.Text = link
+	if copyToClipboard(link) then
+		setStatus("Link copied to your clipboard. Open it in your browser.", "ok")
+	else
+		setStatus("Copy the link below and open it in your browser.", "info")
+	end
+end)
+
+CopyBtn.MouseButton1Click:Connect(function()
+	if LinkBox.Text == "" then
+		LinkBox.Text = getKeyLink()
+	end
+	if copyToClipboard(LinkBox.Text) then
+		setStatus("Link copied again.", "ok")
+	else
+		setStatus("Your executor can't copy. Select the link and copy it.", "err")
+	end
+end)
+
+VerifyBtn.MouseButton1Click:Connect(function()
+	task.spawn(verify, KeyBox.Text, false)
+end)
+
+KeyBox.FocusLost:Connect(function(enterPressed)
+	if enterPressed and trim(KeyBox.Text) ~= "" then
+		task.spawn(verify, KeyBox.Text, false)
+	end
+end)
+
+-- Returning user: try the remembered key first
+local saved = loadSavedKey()
+if saved then
+	KeyBox.Text = saved
+	task.spawn(verify, saved, true)
+end
